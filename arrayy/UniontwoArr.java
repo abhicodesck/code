@@ -3,7 +3,7 @@ package Arrayy;
 import java.util.ArrayList;
 
 public class UniontwoArr {
-    public static ArrayList<Integer> unionn(int[] arr1, int[] arr2){
+    public ArrayList<Integer> unionn(int[] arr1, int[] arr2){
         ArrayList<Integer> arr = new ArrayList<>();
         int i=0,j=0;
         while(i<arr1.length && j<arr2.length){

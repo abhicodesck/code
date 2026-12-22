@@ -1,10 +1,12 @@
 package Stackk;
 
+import Queuue.Q;
+
 public class Stackimp {
     public static void main(String[] args) {
-        stimp obj = new stimp(5);
-        obj.push(7);
-        System.out.println(obj.size());
+        Q obj = new Q(5);
+        obj.enqueue(7);
+        
     }
 
 }
